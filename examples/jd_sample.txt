@@ -1,0 +1,27 @@
+Senior Python Developer - Fast Growth Startup
+
+We're looking for an experienced Python developer to join our core engineering team.
+
+Requirements:
+- 5+ years of professional Python development
+- Strong experience with FastAPI or Django
+- REST API design and development
+- SQL and NoSQL databases (PostgreSQL, MongoDB)
+- Docker containerization
+- Git version control
+- Experience with CI/CD pipelines
+
+Nice to Have:
+- Kubernetes orchestration
+- AWS or GCP cloud platforms
+- Machine learning / Data Science background
+- API performance optimization
+- System design at scale
+
+Responsibilities:
+- Design and build scalable backend services
+- Mentor junior developers
+- Participate in code reviews
+- Contribute to architectural decisions
+
+Compensation: $120-160k + equity

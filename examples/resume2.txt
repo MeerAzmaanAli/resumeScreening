@@ -1,0 +1,33 @@
+SARAH WILLIAMS
+sarah.williams@email.com | +1-555-0202
+
+PROFILE
+Aspiring full-stack developer with 2 years of experience in web development. Enthusiastic about learning new technologies and building user-friendly applications.
+
+SKILLS
+Languages: JavaScript, HTML, CSS, Python (basics)
+Frontend: React, Vue.js
+Tools: Git, VSCode
+
+EXPERIENCE
+
+Junior Frontend Developer | WebDesign Co (2022 - Present)
+- Built responsive web interfaces using React
+- Collaborated with designers on UI/UX implementation
+- Fixed bugs and performed minor refactoring
+
+Web Developer Intern | Digital Agency (2021 - 2022)
+- Created static websites using HTML/CSS
+- Basic JavaScript for form validation
+- Learned Git basics
+
+EDUCATION
+Bootcamp Certificate in Full Stack Development (2021)
+High School Diploma (2019)
+
+PROJECTS
+- Portfolio website: React + Firebase
+- Todo app: Vue.js with local storage
+
+INTERESTS
+Web design, learning backend development, open source

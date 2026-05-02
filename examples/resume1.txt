@@ -1,0 +1,42 @@
+JOHN DANIEL
+john.daniel@email.com | +1-555-0101 | LinkedIn.com/in/johndaniel
+
+PROFESSIONAL SUMMARY
+Senior Software Engineer with 7 years of experience building scalable backend systems using Python and modern cloud technologies. Proven track record of delivering high-performance REST APIs and mentoring engineering teams.
+
+TECHNICAL SKILLS
+Languages: Python, JavaScript, SQL
+Frameworks: FastAPI, Django, Flask
+Databases: PostgreSQL, MongoDB, Redis
+DevOps: Docker, GitHub Actions, AWS (EC2, S3, Lambda)
+Tools: Git, Postman, Linux, Kubernetes basics
+
+PROFESSIONAL EXPERIENCE
+
+Senior Backend Engineer | TechCorp (2021 - Present)
+- Led development of microservices architecture using FastAPI serving 10M+ requests/day
+- Designed and implemented PostgreSQL schemas for complex business logic
+- Mentored team of 4 junior developers, conducting code reviews and design discussions
+- Implemented Docker containers for all services, reducing deployment time by 60%
+- Set up CI/CD pipelines using GitHub Actions
+
+Backend Developer | StartupXYZ (2018 - 2021)
+- Developed REST APIs using Django and FastAPI
+- Optimized database queries improving response time from 2s to 200ms
+- Worked with MongoDB for document storage in real-time features
+- Collaborated with frontend team on API contracts and integration
+
+Junior Developer | WebServices Inc (2016 - 2018)
+- Built Python scripts for data processing
+- Contributed to Flask application maintenance
+- Learned Git workflows and best practices
+
+EDUCATION
+B.Tech in Computer Science | State University (2016)
+
+PROJECTS
+- Personal finance API: FastAPI + PostgreSQL, processing 50K transactions/month
+- Open source: Contributed to popular Python library (200+ stars on GitHub)
+
+CERTIFICATIONS
+- AWS Solutions Architect Associate (2022)
